@@ -127,5 +127,18 @@
       <link>https://ranuk12.github.io/autopsia-mental-feed/audio/2026-12-13-alc-sser-y-la-noche-en-que-la-televisi-n-entr-a-la.mp3</link>
       <enclosure url="https://ranuk12.github.io/autopsia-mental-feed/audio/2026-12-13-alc-sser-y-la-noche-en-que-la-televisi-n-entr-a-la.mp3" length="25969754" type="audio/mpeg" />
     </item>
+    <item>
+      <title>El clavo en la sien y el chico que volvió al velorio</title>
+      <description>Un nene de tres años en su cajón blanco, y un vecino de dieciséis que se agacha a tocarle la sien. Vas a saber qué fue a buscar con los dedos, por qué ningún adulto lo frenó durante ocho años y cómo Argentina empezó a preguntarse a quién se castiga cuando el que mata no entiende.</description>
+      <ns1:summary>Un nene de tres años en su cajón blanco, y un vecino de dieciséis que se agacha a tocarle la sien. Vas a saber qué fue a buscar con los dedos, por qué ningún adulto lo frenó durante ocho años y cómo Argentina empezó a preguntarse a quién se castiga cuando el que mata no entiende.</ns1:summary>
+      <ns1:author>Marcos Soler · Ranuk IT Solutions</ns1:author>
+      <ns1:explicit>false</ns1:explicit>
+      <ns1:episodeType>full</ns1:episodeType>
+      <ns1:duration>17:12</ns1:duration>
+      <pubDate>Sun, 20 Dec 2026 03:39:20 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-20-el-clavo-en-la-sien-y-el-chico-que-volvi-al-velori</guid>
+      <link>https://ranuk12.github.io/autopsia-mental-feed/audio/2026-12-20-el-clavo-en-la-sien-y-el-chico-que-volvi-al-velori.mp3</link>
+      <enclosure url="https://ranuk12.github.io/autopsia-mental-feed/audio/2026-12-20-el-clavo-en-la-sien-y-el-chico-que-volvi-al-velori.mp3" length="25165074" type="audio/mpeg" />
+    </item>
   </channel>
 </rss>
